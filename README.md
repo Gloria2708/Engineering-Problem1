@@ -14,15 +14,16 @@ Calculate and print the length of the hypotenuse to 2 decimal places.
 
 Print 1–10 on the next 10 lines. 
 
+
+
 Predict 
 
 Together with your lab partners, predict what the bugs in the program will be. Do the calculations yourselves and examine the code. Try to predict the exact output of the corrected program and find each bug. 
 
+
+
+
 Check-in 1: Show your predictions and calculations to your instructor or TA before running the program. 
-
- 
-
- 
 
  
 
@@ -40,6 +41,8 @@ Were there any errors that you did not originally predict?
 
  
 
+
+
 Investigate and Modify  
 
 Try to find each error in the code and fix it. Start with the compilation errors (the ones that stop the program from compiling), then the runtime errors (the ones that stop the program from executing while it's running), then move on to the logic errors (the ones that give the wrong output). 
@@ -48,17 +51,19 @@ There is 1 compilation error, 1 runtime error, and the rest are logic errors.
 
 List each error you corrected and explain how you fixed it. Once you have corrected all of the errors, run the program again and compare the output to your original calculations. 
 
+
  
 
 Check-in 2: Show your corrected code and output to your TA. 
+
 
  
 
 Problem 2: Create  
 
 An engineering team is designing a rectangular garden with a circular pond in the center. They need to calculate the dimensions of the garden and the cost of covering the remaining area with grass. The garden is 12 meters long and 8 meters wide. The pond has a radius of 2 meters. The cost of grass is $5.50 per square meter. 
-
  
+
 
 Create a new Java file named GardenDesign.java. 
 
@@ -78,11 +83,18 @@ Print all calculated values to 2 decimal places with appropriate labels and unit
 
 Store the dimensions and cost in variables. Change the values and run the program again to ensure that it still performs the calculations correctly.  
 
+
+
+
 Create and Run 
 
 Write the program from scratch using the requirements listed above. Run the program and compare the output to your predictions. If the output is different than expected, investigate and modify your code. 
 
+
+
+
 Check-in 3: Show your completed program and both sets of test results to your instructor or TA. Be prepared to explain how your program works. 
+
 
  
 
