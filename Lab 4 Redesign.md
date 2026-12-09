@@ -101,8 +101,7 @@ Check-in 3: Show your completed program and both sets of test results to your in
 
 Flash Cards  
 
-Complete the flash cards with your lab partner as we have previously. Create two flash cards asking questions about formatted output, two flash cards asking questions about using the Math class, and one flash card asking questions about the different types of programming errors. 
-
+Complete the flash cards with your lab partner. https://docs.google.com/forms/d/e/1FAIpQLSfONRfNsA4ZBSCUX5IcEVPCEqdtvcDunG_FIv5y4S5dBqb4QQ/viewform?usp=publish-editor 
  
 
  
