@@ -92,6 +92,14 @@ Create and Run
 Write the program from scratch using the requirements listed above. Run the program and compare the output to your predictions. If the output is different than expected, investigate and modify your code. 
 
 
+Critical thinking questions:  
+
+Why is decimal precision important when performing mathematical calculations in a program?  
+
+What is the difference between a compilation error, a runtime error, and a logic error? Which is the most difficult to identify and why?  
+
+Why might a programmer use functions from the Math class instead of writing their own mathematical functions?  
+
 
 
 Check-in 3: Show your completed program and both sets of test results to your instructor or TA. Be prepared to explain how your program works. 
