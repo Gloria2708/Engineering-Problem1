@@ -16,6 +16,7 @@ Print 1–10 on the next 10 lines.
 
 
 
+
 Predict 
 
 Together with your lab partners, predict what the bugs in the program will be. Do the calculations yourselves and examine the code. Try to predict the exact output of the corrected program and find each bug. 
