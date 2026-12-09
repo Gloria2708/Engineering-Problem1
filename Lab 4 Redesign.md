@@ -24,7 +24,7 @@ Together with your lab partners, predict what the bugs in the program will be. D
 
 
 
-Check-in 1: Show your predictions and calculations to your instructor or TA before running the program. 
+Check-in 1: Show your predictions and calculations to your instructor or TA before running the program. https://docs.google.com/forms/d/1tw7P4JAeoTa3CeL_qB3ROy3FNQVnHCdD8OGxTiJLhjM/edit
 
  
 
@@ -55,7 +55,7 @@ List each error you corrected and explain how you fixed it. Once you have correc
 
  
 
-Check-in 2: Show your corrected code and output to your TA. 
+Check-in 2: Show your corrected code and output to your TA. https://docs.google.com/forms/d/107PPjJQhOml23oFFFmJSXRHI_7q0Z_IUK3QVkfi-C_M/edit
 
 
  
@@ -102,7 +102,7 @@ Why might a programmer use functions from the Math class instead of writing thei
 
 
 
-Check-in 3: Show your completed program and both sets of test results to your instructor or TA. Be prepared to explain how your program works. 
+Check-in 3: Show your completed program and both sets of test results to your instructor or TA. Be prepared to explain how your program works. https://docs.google.com/forms/d/e/1FAIpQLScMgSxzg2MNEDtQZmr8hXYpN1mP-OW7dqsFJcZkbrYtsxlCJA/viewform?usp=publish-editor
 
 
  
