@@ -14,3 +14,5 @@ Gloria
 What I liked about the Rock, Paper, Scissors Lab is that it is an interactive program about the popular game that everyone knows. I enjoyed making the part that would dissect a word letter by letter and tell you what percentage of the way the word was based on each letter. 
 
 This lab helped me further learn how to have sentences be a part of your program’s output, and how to make a program that is interactive.  
+
+[Week11Lab.pdf](https://github.com/user-attachments/files/36112708/Week11Lab.pdf)
